@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "N8jqwH1IYw4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\antho\\Documents\\PRO\\ISITECH\\ESI 4\\C Sharp - Design Pattern\\TP\\TP2\\tp2-structure-depart\\depart\\src\\AutoNova.Structure\\AutoNova.Structure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\antho\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.0\\microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512",
+    "C:\\Users\\antho\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

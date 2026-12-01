@@ -1,0 +1,12 @@
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\bin\Debug\net10.0\AutoNova.Structure.deps.json
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\bin\Debug\net10.0\AutoNova.Structure.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\bin\Debug\net10.0\AutoNova.Structure.pdb
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\AutoNova.Structure.csproj.AssemblyReference.cache
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\AutoNova.Structure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\AutoNova.Structure.AssemblyInfoInputs.cache
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\AutoNova.Structure.AssemblyInfo.cs
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\AutoNova.Structure.csproj.CoreCompileInputs.cache
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\AutoNova.Structure.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\refint\AutoNova.Structure.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\AutoNova.Structure.pdb
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\ref\AutoNova.Structure.dll
