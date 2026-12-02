@@ -10,3 +10,4 @@ C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-s
 C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\refint\AutoNova.Structure.dll
 C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\AutoNova.Structure.pdb
 C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\ref\AutoNova.Structure.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\TP\TP2\tp2-structure-depart\depart\src\AutoNova.Structure\obj\Debug\net10.0\AutoNova.Structure.sourcelink.json
